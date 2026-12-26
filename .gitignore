@@ -1,0 +1,46 @@
+# Environment and secrets
+.env
+*.env.local
+
+# Python virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node & Frontend
+node_modules/
+frontend/dist/
+frontend/node_modules/
+.npm/
+
+# Application storage & data directories
+storage/
+!storage/
+storage/*
+!storage/uploads/
+storage/uploads/*
+!storage/uploads/.gitkeep
+!storage/work/
+storage/work/*
+!storage/work/.gitkeep
+!storage/outputs/
+storage/outputs/*
+!storage/outputs/.gitkeep
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.wav

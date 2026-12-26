@@ -1,0 +1,88 @@
+{
+  "sizes": {
+    "small": 0.82,
+    "medium": 1.0,
+    "large": 1.18
+  },
+  "positions": {
+    "lower": 470,
+    "middle": 960,
+    "upper": 1550
+  },
+  "split_safe_positions": {
+    "lower": 470,
+    "middle": 760,
+    "upper": 1180
+  },
+  "script_fallbacks": {
+    "cyrillic": "Inter"
+  },
+  "styles": {
+    "bold_pop": {
+      "font_name": "Anton",
+      "font_size": 76,
+      "primary_color": "#FFFFFF",
+      "active_color": "#FFE04A",
+      "outline_color": "#000000",
+      "box_color": "#FF6A3D",
+      "bold": true,
+      "outline_width": 5.0,
+      "shadow": 2.5,
+      "active_scale": 108,
+      "underline_active": false,
+      "highlight_box": false,
+      "min_display_seconds": 0.35,
+      "margin_vertical": 470,
+      "hook_margin_vertical": 150,
+      "max_chars_per_line": 30,
+      "glyph_width_factor": 0.54,
+      "line_spacing": 1.15,
+      "box_padding": 12,
+      "box_radius": 18
+    },
+    "clean_minimal": {
+      "font_name": "Inter",
+      "font_size": 62,
+      "primary_color": "#FFFFFF",
+      "active_color": "#5DE2C1",
+      "outline_color": "#101010",
+      "box_color": "#253C38",
+      "bold": false,
+      "outline_width": 1.5,
+      "shadow": 1.0,
+      "active_scale": 100,
+      "underline_active": true,
+      "highlight_box": false,
+      "min_display_seconds": 0.35,
+      "margin_vertical": 470,
+      "hook_margin_vertical": 150,
+      "max_chars_per_line": 34,
+      "glyph_width_factor": 0.52,
+      "line_spacing": 1.15,
+      "box_padding": 12,
+      "box_radius": 18
+    },
+    "highlight_box": {
+      "font_name": "Inter",
+      "font_size": 64,
+      "primary_color": "#FFFFFF",
+      "active_color": "#FFFFFF",
+      "outline_color": "#000000",
+      "box_color": "#E84B70",
+      "bold": true,
+      "outline_width": 2.0,
+      "shadow": 0.0,
+      "active_scale": 100,
+      "underline_active": false,
+      "highlight_box": true,
+      "min_display_seconds": 0.35,
+      "margin_vertical": 470,
+      "hook_margin_vertical": 150,
+      "max_chars_per_line": 32,
+      "glyph_width_factor": 0.52,
+      "line_spacing": 1.15,
+      "box_padding": 14,
+      "box_radius": 18
+    }
+  }
+}
